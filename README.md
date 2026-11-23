@@ -174,7 +174,7 @@ salesforce-core-skills/                  # repo root = a marketplace
             └── sf-test/
 ```
 
-The marketplace pattern means future contributors can add more plugins under `plugins/<name>/` and register them in `marketplace.json` — the install URL stays the same.
+The marketplace pattern means more plugins can be added under `plugins/<name>/` and registered in `marketplace.json` — the install URL stays the same.
 
 ## Install
 
@@ -266,13 +266,11 @@ For reports, analysis and simple metadata tasks a fast model (e.g. Sonnet) is a 
 
 ## Contributing
 
-PRs welcome. Especially useful contributions:
+This collection is maintained by Kugamon. Outside pull requests aren't accepted, but issues are welcome: if a skill gives wrong guidance for your org or a newer Salesforce release, open an [issue](https://github.com/kugamon/salesforce-core-skills/issues) — the bug template asks for the prompt, the org shape and what went wrong, and good reports become eval cases.
 
-- Additional skills (e.g. sf-deploy, sf-docs) — drop a folder under `plugins/salesforce-core/skills/`
-- New plugins under `plugins/<name>/`, registered in `marketplace.json`
-- Improved scoring rubrics and reference guides as Salesforce releases evolve
+Ideas for new skills are welcome as issues too (there's a template). [CONTRIBUTING.md](CONTRIBUTING.md) describes how the skills are built and released.
 
-Keep skill files terse — a focused skill that triggers correctly beats a sprawling one Claude scrolls past.
+The MIT license lets you fork and adapt it for your own use.
 
 ## Related projects
 
