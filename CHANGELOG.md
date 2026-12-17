@@ -2,6 +2,17 @@
 
 Releases: https://github.com/kugamon/salesforce-core-skills/releases
 
+## [2.3.2] — 2026-12-17
+
+### Fixes
+
+- **hooks** — quote ${CLAUDE_PLUGIN_ROOT} so the hooks run when the plugin path has a space
+
+### Documentation
+
+- contributing — issues welcome, outside pull requests not accepted
+- **license** — list all copyright holders at the top so GitHub detects MIT
+
 ## [2.3.1] — 2026-08-30
 
 ### Fixes
